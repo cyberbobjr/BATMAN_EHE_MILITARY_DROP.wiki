@@ -1,6 +1,6 @@
 # Server admin
 
-[Français](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-06-server-admin) · [Guide home](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-Home) · Previous: [Liaison post](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-05-liaison-post) · Next: [FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-07-faq)
+[Français](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-06-server-admin) · [Guide home](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-Home) · Previous: [Liaison post](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-05-liaison-post) · Next: [Fulton extraction](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-07-fulton)
 
 ## Sandbox options
 
@@ -90,7 +90,7 @@ The mod reads its options each time it uses them: a new value counts for the nex
 
 ### Fulton extraction
 
-See [Fulton extraction](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-08-fulton).
+See [Fulton extraction](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-07-fulton).
 
 | Option | Key | Default | Effect |
 |---|---|---|---|

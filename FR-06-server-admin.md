@@ -1,6 +1,6 @@
 # Administration
 
-[English](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-06-server-admin) · [Sommaire du guide](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-Home) · Précédent : [Poste de liaison](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-05-liaison-post) · Suivant : [FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-07-faq)
+[English](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-06-server-admin) · [Sommaire du guide](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-Home) · Précédent : [Poste de liaison](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-05-liaison-post) · Suivant : [Extraction Fulton](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-07-fulton)
 
 ## Options du bac à sable
 
@@ -90,7 +90,7 @@ Le mod lit ses options à chaque usage : une nouvelle valeur vaut pour l'appel, 
 
 ### Extraction Fulton
 
-Voir [Extraction Fulton](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-08-fulton).
+Voir [Extraction Fulton](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-07-fulton).
 
 | Option | Clé | Défaut | Effet |
 |---|---|---|---|

@@ -12,5 +12,5 @@ Military Drop is a Project Zomboid Build 42.21 mod: call the army by radio, fill
 4. [Trust and missions](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-04-trust-and-missions): personal reputation, gains/losses table, migration from collective scores, reports, dog tags, recon, clearance and radio checks.
 5. [Liaison post](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-05-liaison-post): turn a fixed military radio into your station's console.
 6. [Server admin](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-06-server-admin): sandbox options, requisition lots file, drop zones for PvP servers, admin tools, files, debug commands.
-7. [FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-07-faq)
-8. [Fulton extraction](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-08-fulton): send intelligence and gear by balloon for trust.
+7. [Fulton extraction](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-07-fulton): send intelligence and gear by balloon for trust.
+8. [FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-08-faq)

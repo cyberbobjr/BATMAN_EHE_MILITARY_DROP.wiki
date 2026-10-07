@@ -1,6 +1,6 @@
 # FAQ
 
-[Français](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-07-faq) · [Guide home](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-Home) · Previous: [Server admin](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-06-server-admin) · Next: [Fulton extraction](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-08-fulton)
+[Français](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-08-faq) · [Guide home](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-Home) · Previous: [Fulton extraction](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-07-fulton)
 
 **Nobody answers, only static.**
 The frequency or the code is wrong, and the base does not say which. Check the frequency circled on a memo, decode this week's code again (it changes every Monday at 00:00), and make sure you use a military radio. After 3 wrong codes in a day, the base stays silent until the next day.

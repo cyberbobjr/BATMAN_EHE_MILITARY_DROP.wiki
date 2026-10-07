@@ -11,8 +11,8 @@
 - [Trust and missions](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-04-trust-and-missions)
 - [Liaison post](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-05-liaison-post)
 - [Server admin](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-06-server-admin)
-- [FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-07-faq)
-- [Fulton extraction](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-08-fulton)
+- [Fulton extraction](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-07-fulton)
+- [FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-08-faq)
 
 ## Français
 
@@ -23,6 +23,6 @@
 - [Confiance et missions](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-04-trust-and-missions)
 - [Poste de liaison](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-05-liaison-post)
 - [Administration](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-06-server-admin)
-- [FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-07-faq)
-- [Extraction Fulton](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-08-fulton)
+- [Extraction Fulton](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-07-fulton)
+- [FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-08-faq)
 

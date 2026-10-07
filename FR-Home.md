@@ -12,5 +12,5 @@ Military Drop est un mod Project Zomboid Build 42.21 : appelez l'armée par radi
 4. [Confiance et missions](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-04-trust-and-missions) : réputation personnelle, tableau des gains et pertes, migration depuis les notes collectives, rapports, plaques, reconnaissance, nettoyage et contrôle.
 5. [Poste de liaison](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-05-liaison-post) : faire d'une radio militaire fixe la console de votre station.
 6. [Administration](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-06-server-admin) : options du bac à sable, fichier des lots, zones de largage des serveurs PvP, outils d'admin, fichiers, commandes de débogage.
-7. [FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-07-faq)
-8. [Extraction Fulton](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-08-fulton) : envoyer renseignement et matériel par ballon contre de la confiance.
+7. [Extraction Fulton](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-07-fulton) : envoyer renseignement et matériel par ballon contre de la confiance.
+8. [FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-08-faq)

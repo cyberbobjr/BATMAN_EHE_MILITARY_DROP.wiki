@@ -1,6 +1,6 @@
 # Extraction Fulton
 
-[English](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-08-fulton) · [Sommaire](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-Home) · Précédent : [FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-07-faq)
+[English](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-07-fulton) · [Sommaire](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-Home) · Précédent : [Administration](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-06-server-admin) · Suivant : [FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-08-faq)
 
 Le commandement veut du renseignement et du matériel venus de la zone infectée. Rangez-les dans un **kit d'extraction Fulton**, gonflez son ballon à l'hélium, et un avion l'accroche au passage. Le commandement vous paie en [confiance](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-04-trust-and-missions).
 

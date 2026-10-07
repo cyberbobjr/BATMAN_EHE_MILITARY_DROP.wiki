@@ -1,6 +1,6 @@
 # Fulton extraction
 
-[Français](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-08-fulton) · [Guide home](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-Home) · Previous: [FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-07-faq)
+[Français](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-07-fulton) · [Guide home](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-Home) · Previous: [Server admin](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-06-server-admin) · Next: [FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-08-faq)
 
 Command wants intelligence and gear from the infected zone. Pack them in a **Fulton recovery kit**, inflate its balloon with helium, and an aircraft snatches it on the fly. Command pays you in [trust](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-04-trust-and-missions).
 
