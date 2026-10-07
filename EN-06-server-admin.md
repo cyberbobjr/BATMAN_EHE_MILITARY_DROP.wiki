@@ -55,7 +55,7 @@ The mod reads its options each time it uses them: a new value counts for the nex
 
 | Option | Key | Default | Effect |
 |---|---|---|---|
-| Daily trust cap | `TrustDailyCap` | 8 | Most trust a character earns per day from everything except drops. 0: only drops count. |
+| Daily trust cap | `TrustDailyCap` | 10 | Most trust a character earns per day from everything except drops. 0: only drops count. |
 | Command post bonus (percent) | `TrustPostBonus` | 50 | Extra trust for exchanges made from the liaison post. |
 | Line cut (days) | `TrustLineCutDays` | 3 | Days without drops when trust falls under 15. 0: never cut. |
 | Hours to recover a drop | `TrustDropLostHours` | 48 | After this, an unopened drop is lost (-10). |
@@ -87,6 +87,16 @@ The mod reads its options each time it uses them: a new value counts for the nex
 | Decoy cost (points) | `DecoyCost` | 3 | |
 | Decoy siren duration (hours) | `DecoySirenHours` | 6 | |
 | Decoy siren noise radius (tiles) | `DecoyNoiseRadius` | 120 | Only while the area around the crate is loaded. |
+
+### Fulton extraction
+
+See [Fulton extraction](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-08-fulton).
+
+| Option | Key | Default | Effect |
+|---|---|---|---|
+| Fulton: reward (percent) | `FultonValue` | 100 | Scales the trust paid for items sent by Fulton. Still limited by the daily cap, except the cure (Zombie Virus Vaccine). 0: Fulton pick-ups disabled (radio button greyed out). |
+| Fulton: pick-up window (minutes) | `FultonWindowMinutes` | 30 | Game minutes to release a Fulton after a radio request. At least 5. |
+| Fulton: loot rate (percent) | `FultonLootRate` | 100 | Helium tanks (gift and toy stores, army storage) and damaged kits (army storage, Mayday wreck pilot 25 %, supply crate without an order 5 %). 0: none. Applied to containers filled after a change. |
 
 ### Helicopter crash (Mayday branch)
 

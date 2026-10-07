@@ -16,6 +16,7 @@ These files are the source of the wiki pages. / Ces fichiers sont la source des 
 | [5. Liaison post](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-05-liaison-post) | [5. Poste de liaison](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-05-liaison-post) |
 | [6. Server admin](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-06-server-admin) | [6. Administration](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-06-server-admin) |
 | [7. FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-07-faq) | [7. FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-07-faq) |
+| [8. Fulton extraction](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-08-fulton) | [8. Extraction Fulton](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-08-fulton) |
 
 Build 42.21 · single player and multiplayer / solo et multijoueur.
 

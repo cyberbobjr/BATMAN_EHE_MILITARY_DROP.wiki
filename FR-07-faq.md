@@ -1,6 +1,6 @@
 # FAQ
 
-[English](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-07-faq) · [Sommaire du guide](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-Home) · Précédent : [Administration](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-06-server-admin)
+[English](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-07-faq) · [Sommaire du guide](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-Home) · Précédent : [Administration](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-06-server-admin) · Suivant : [Extraction Fulton](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-08-fulton)
 
 **Personne ne répond, seulement des grésillements.**
 La fréquence ou le code est faux, et la base ne dit pas lequel. Vérifiez la fréquence entourée sur une note, redéchiffrez le code de la semaine (il change chaque lundi à 00:00), et assurez-vous d'utiliser une radio militaire. Après 3 codes faux dans la journée, la base se tait jusqu'au lendemain.
