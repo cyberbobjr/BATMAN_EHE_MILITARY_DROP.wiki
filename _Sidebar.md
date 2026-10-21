@@ -13,6 +13,7 @@
 - [Server admin](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-06-server-admin)
 - [Fulton extraction](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-07-fulton)
 - [FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-08-faq)
+- [Helicopter crash (Mayday)](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-09-helicopter-crash)
 
 ## Français
 
@@ -25,4 +26,5 @@
 - [Administration](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-06-server-admin)
 - [Extraction Fulton](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-07-fulton)
 - [FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-08-faq)
+- [Hélicoptère abattu (Mayday)](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-09-helicopter-crash)
 

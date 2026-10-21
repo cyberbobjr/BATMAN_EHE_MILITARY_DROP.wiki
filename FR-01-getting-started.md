@@ -4,7 +4,7 @@
 
 Military Drop permet d'appeler l'armée par radio pour obtenir un largage de ravitaillement. Un hélicoptère passe, largue une caisse loin de vous et annonce le point de chute à tous ceux qui écoutent. Le bruit attire les morts.
 
-![Une caisse de ravitaillement entourée de zombies](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-decoy-crate.png)
+![Une caisse de ravitaillement entourée de zombies](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-decoy-crate.png)
 
 ## Installation
 
@@ -17,7 +17,7 @@ Aucun autre mod n'est nécessaire. Vous pouvez ajouter le mod à une partie en c
 ## Ce qu'il vous faut
 
 - **Une radio militaire.** Elles seules peuvent appeler la base :
-  - Talkie-Walkie de l'Armée américaine (en main, à la ceinture, dans un sac ou posé au sol) ;
+  - Talkie-Walkie de l'Armée américaine (en main, dans un sac ou posé au sol ; accroché à la ceinture, il écoute seulement) ;
   - Poste radio nomade de l'Armée américaine ;
   - Radioamateur de l'Armée américaine (posé). Il peut aussi devenir votre [poste de liaison](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-05-liaison-post).
 - **La fréquence militaire.** Elle est écrite sur les notes de service portées par les zombies militaires et policiers. Elle change à chaque partie.

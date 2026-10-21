@@ -4,7 +4,7 @@
 
 A liaison post is a fixed military radio that your station uses as its base. It keeps a log of what the base says, shows your orders and trust, and gives more trust for announced dog tags.
 
-![Liaison post console](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/console-en.png)
+![Liaison post console](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/console-en.png)
 
 *Out-of-game render.*
 
@@ -37,6 +37,6 @@ A liaison post is a fixed military radio that your station uses as its base. It 
 
 The console stays open while you use its buttons, and closes if you walk away from the radio.
 
-![The console and the form in game](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-console-requisition.png)
+![The console and the form in game](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-console-requisition.png)
 
 > The console never tells you whether the radio is on the military frequency. Use the memos.

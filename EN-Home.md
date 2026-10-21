@@ -4,7 +4,7 @@
 
 Military Drop is a Project Zomboid Build 42.21 mod: call the army by radio, fill a requisition form, and race the dead to the supply crate.
 
-![A supply crate in game](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/header.png)
+![A supply crate in game](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/header.png)
 
 1. [Getting started](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-01-getting-started): install, what you need, single player and multiplayer, compatibility.
 2. [Calling a drop](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-02-calling-a-drop): frequency, weekly code, numbers station and codebook, the radio's Logistics section, helicopter, crate and horde.
@@ -14,3 +14,4 @@ Military Drop is a Project Zomboid Build 42.21 mod: call the army by radio, fill
 6. [Server admin](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-06-server-admin): sandbox options, requisition lots file, drop zones for PvP servers, admin tools, files, debug commands.
 7. [Fulton extraction](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-07-fulton): send intelligence and gear by balloon for trust.
 8. [FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-08-faq)
+9. [Helicopter crash](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-09-helicopter-crash): the MAYDAY, the crash site, wreck salvage and the flight recorder.

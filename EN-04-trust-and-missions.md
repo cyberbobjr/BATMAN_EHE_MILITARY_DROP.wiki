@@ -52,7 +52,7 @@ All values below are defaults; all durations are game time.
 
 These exchanges need **no code**: only a military radio tuned to the military frequency. They are in the **Logistics** section of the radio window (**Device Options**).
 
-![Logistics section](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-walkie-logistics-section.png)
+![Logistics section](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-walkie-logistics-section.png)
 
 *In game.*
 
@@ -72,7 +72,7 @@ Military zombies drop the game's own dog tags, engraved with the soldier's name.
 
 From time to time, the base gives an order to **all stations** on the military frequency. Missions are public: every station that hears them can compete. Only listeners get the map marker.
 
-![Missions on the console and the announcement in game](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-console-missions.png)
+![Missions on the console and the announcement in game](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-console-missions.png)
 
 ### Recon
 
@@ -90,7 +90,7 @@ A red **skull** marks the zone. The horde appears when the first player comes ne
 - When **90%** of the horde is dead, the character that killed the most gets +5. Fire and traps kill zombies but credit nobody.
 
 
-Map symbols of the missions: <img src="https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/map-symbol-recon.png" width="32" alt="Blue eye"> reconnaissance, <img src="https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/map-symbol-clearance.png" width="32" alt="Red skull"> clearance (see [Map symbols](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-02-calling-a-drop#map-symbols)).
+Map symbols of the missions: <img src="https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/map-symbol-recon.png" width="32" alt="Blue eye"> reconnaissance, <img src="https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/map-symbol-clearance.png" width="32" alt="Red skull"> clearance (see [Map symbols](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-02-calling-a-drop#map-symbols)).
 
 ### Radio check
 

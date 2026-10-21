@@ -4,7 +4,7 @@
 
 Un poste de liaison est une radio militaire fixe dont votre station fait sa base. Il garde le journal de ce que dit la base, affiche vos ordres et votre confiance, et rapporte davantage pour les matricules annoncés.
 
-![Console du poste de liaison](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/console-fr.png)
+![Console du poste de liaison](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/console-fr.png)
 
 *Rendu hors jeu.*
 
@@ -14,7 +14,7 @@ Un poste de liaison est une radio militaire fixe dont votre station fait sa base
 2. Alimentez-le (secteur, groupe électrogène ou pile), allumez-le, réglez-le sur la fréquence militaire.
 3. Clic droit, **Options de l'appareil**. Dans la section **Logistique**, appuyez sur **Poste de liaison**.
 
-![Le bouton Poste de liaison](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/radio-post-button-fr.png)
+![Le bouton Poste de liaison](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/radio-post-button-fr.png)
 
 *Rendu hors jeu.*
 
@@ -41,7 +41,7 @@ Un poste de liaison est une radio militaire fixe dont votre station fait sa base
 
 La console reste ouverte quand vous utilisez ses boutons, et se ferme si vous vous éloignez de la radio.
 
-![La console et le formulaire en jeu](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-console-requisition.png)
+![La console et le formulaire en jeu](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-console-requisition.png)
 
 *En jeu (version anglaise).*
 

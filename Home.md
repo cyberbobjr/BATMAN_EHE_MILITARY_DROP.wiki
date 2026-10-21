@@ -4,7 +4,7 @@ Online wiki / Wiki en ligne : [English](https://github.com/cyberbobjr/BATMAN_EHE
 
 These files are the source of the wiki pages. / Ces fichiers sont la source des pages du wiki.
 
-![Military Drop](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/header.png)
+![Military Drop](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/header.png)
 
 | English | Français |
 |---|---|
@@ -17,6 +17,7 @@ These files are the source of the wiki pages. / Ces fichiers sont la source des 
 | [6. Server admin](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-06-server-admin) | [6. Administration](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-06-server-admin) |
 | [7. Fulton extraction](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-07-fulton) | [7. Extraction Fulton](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-07-fulton) |
 | [8. FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-08-faq) | [8. FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-08-faq) |
+| [9. Helicopter crash](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-09-helicopter-crash) | [9. Hélicoptère abattu](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-09-helicopter-crash) |
 
 Build 42.21 · single player and multiplayer / solo et multijoueur.
 

@@ -6,7 +6,7 @@
 
 Les zombies militaires et policiers portent parfois une **Note de service militaire** (environ 1 sur 50 par défaut). Clic droit, **Inspecter**.
 
-![Note de service militaire](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/memo-fr.png)
+![Note de service militaire](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/memo-fr.png)
 
 *Rendu hors jeu. Dans votre partie, les fréquences sont différentes.*
 
@@ -17,7 +17,7 @@ Les zombies militaires et policiers portent parfois une **Note de service milita
 
 Un code se compose de deux mots de l'alphabet militaire et de deux chiffres, par exemple `BRAVO-KILO-42`. Majuscules, espaces et tirets n'ont pas d'importance.
 
-Le code change **chaque lundi à 00:00** (calendrier du jeu). Le précédent reste accepté pendant 24 heures.
+Le code change **chaque lundi à 00:00** (calendrier du jeu), **un lundi sur deux**, ou le **1er de chaque mois à 00:00**, selon le choix du serveur (option `CodePeriod`). Le précédent reste accepté pendant 24 heures. Les notes indiquent le bon rythme.
 
 ### La station de chiffres
 
@@ -33,13 +33,13 @@ Elle s'écoute avec une radio militaire, une radio de radioamateur ou le meilleu
 
 Les zombies militaires portent parfois un **Carnet de codes militaire**, qu'on trouve aussi dans les réserves de l'armée. Il n'y a qu'une table par partie : tous les carnets trouvés sont identiques.
 
-![Carnet de codes militaire](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/codebook-fr.png)
+![Carnet de codes militaire](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/codebook-fr.png)
 
 *Rendu hors jeu.*
 
 Cherchez les deux premiers groupes dans la table pour obtenir les deux mots. Les deux derniers chiffres passent en clair. Avec la table ci-dessus, `20-71-58` donne `WHISKEY-ALPHA-58`.
 
-![Carnet et note en jeu](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-codebook-memo.png)
+![Carnet et note en jeu](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-codebook-memo.png)
 
 *En jeu : le carnet de codes et une note de service. Vos fréquences sont différentes.*
 
@@ -53,11 +53,11 @@ Cherchez les deux premiers groupes dans la table pour obtenir les deux mots. Les
 4. Tapez le code dans le champ **Code**. Il est retenu pour ce personnage, même après un rechargement.
 5. Appuyez sur **Demander un largage**.
 
-![La section Logistique de la fenêtre radio](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/radio-logistics-fr.png)
+![La section Logistique de la fenêtre radio](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/radio-logistics-fr.png)
 
 *Rendu hors jeu.*
 
-![La fenêtre du talkie-walkie en jeu](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-walkie-logistics.png)
+![La fenêtre du talkie-walkie en jeu](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-walkie-logistics.png)
 
 *En jeu (interface en anglais) : la fréquence enregistrée en préréglage (« 150.6 MHz drop » ; la vôtre est différente) et la section Logistique en bas.*
 
@@ -66,7 +66,7 @@ Un bouton grisé donne sa raison dans son infobulle (radio éteinte, code manqua
 Où peut être la radio :
 
 - **en main** ;
-- **à la ceinture** : le mod ajoute **Options de l'appareil** au talkie accroché. Il reste allumé, et votre personnage le prend en main pour parler ;
+- **à la ceinture** : écoute seulement. Le mod ajoute **Options de l'appareil** au talkie accroché ; il reste allumé et affiche ce qu'il reçoit au-dessus de votre personnage, mais les boutons d'appel sont grisés : prenez-le en main pour parler ;
 - **dans un sac** : **Options de l'appareil** le prend en main et ouvre sa fenêtre ;
 - **sur le dos** : en solo. En multijoueur, votre personnage la prend en main ;
 - **posée au sol**, à 2 cases au plus.
@@ -89,7 +89,7 @@ Le point de largage est à **150 à 400 cases** de l'appelant, sur une route ou 
 
 > **Zones de largage.** Sur certains serveurs, surtout PvP, l'admin définit des **zones de largage**. La caisse tombe alors dans l'une de ces zones, souvent dans la ville disputée la plus proche, au lieu de 150 à 400 cases de vous, toujours hors de l'eau. Admins : voir [Zones de largage](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-06-server-admin#zones-de-largage).
 
-![Ombre de l'hélicoptère et flèche de direction](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-helicopter.png)
+![Ombre de l'hélicoptère et flèche de direction](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-helicopter.png)
 
 L'hélicoptère s'arrête quand le jeu est en pause, et reprend son vol après une sauvegarde et un rechargement.
 
@@ -107,7 +107,7 @@ Toute radio **allumée et réglée** sur la fréquence militaire à ce moment l'
 
 Vous l'avez manquée ? La base répète la grille de chaque largage dont aucune caisse de ravitaillement n'a été ouverte : *« À toutes les stations, ici Logistique. Caisse de ravitaillement toujours en attente en grille X / Y. »* Par défaut toutes les **6 heures** de jeu, pendant **48 heures** au plus ; les rappels cessent dès qu'une caisse de ravitaillement est ouverte. Un rappel fonctionne comme l'annonce : seule une radio allumée et réglée l'entend et marque votre carte. Tous ceux qui écoutent l'entendent aussi : d'autres peuvent rejoindre la caisse avant vous.
 
-![Repère du largage sur la carte](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-map-drop-marker.png)
+![Repère du largage sur la carte](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-map-drop-marker.png)
 
 ### Symboles sur la carte
 
@@ -115,9 +115,9 @@ La base marque votre carte seulement si l'une de vos radios **entend** l'annonce
 
 | Symbole | Signification | Où |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/map-symbol-drop.png" width="48" alt="Cible verte"> | **Largage** : la grille annoncée d'une caisse (ou d'un leurre, identique) | Sur une route ou au pied d'un bâtiment, jamais dans l'eau |
-| <img src="https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/map-symbol-recon.png" width="48" alt="Œil bleu"> | **Reconnaissance** : le bâtiment ou la route à vérifier | Confirmer à 25 cases au plus du symbole |
-| <img src="https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/map-symbol-clearance.png" width="48" alt="Tête de mort rouge"> | **Nettoyage** : centre de la zone où la horde est signalée | La horde est répartie dans un rayon de 40 cases autour |
+| <img src="https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/map-symbol-drop.png" width="48" alt="Cible verte"> | **Largage** : la grille annoncée d'une caisse (ou d'un leurre, identique) | Sur une route ou au pied d'un bâtiment, jamais dans l'eau |
+| <img src="https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/map-symbol-recon.png" width="48" alt="Œil bleu"> | **Reconnaissance** : le bâtiment ou la route à vérifier | Confirmer à 25 cases au plus du symbole |
+| <img src="https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/map-symbol-clearance.png" width="48" alt="Tête de mort rouge"> | **Nettoyage** : centre de la zone où la horde est signalée | La horde est répartie dans un rayon de 40 cases autour |
 
 Les symboles restent sur la carte après la mission ou le largage : effacez-les vous-même quand ils ne servent plus.
 
@@ -125,9 +125,9 @@ Les symboles restent sur la carte après la mission ou le largage : effacez-les 
 
 Rendez-vous à la grille. La caisse apparaît quand quelqu'un arrive et que la zone est chargée, à 30 cases au plus du point annoncé. Une horde l'attend (3 à 30 zombies par défaut).
 
-![La caisse au sol avec sa fumée verte, et son coffre rempli de caisses de réquisition](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-crate-trunk.png)
+![La caisse au sol avec sa fumée verte, et son coffre rempli de caisses de réquisition](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-crate-trunk.png)
 
-![Le modèle de la caisse de largage](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/crate-model.png)
+![Le modèle de la caisse de largage](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/crate-model.png)
 
 *Rendu hors jeu de la caisse.*
 

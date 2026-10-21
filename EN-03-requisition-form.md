@@ -4,7 +4,7 @@
 
 When the base accepts your call, it answers *"Station Kilo-7, this is Logistics. Send your requisition, over."* and the form opens next to the radio window. You choose what the helicopter brings.
 
-![Requisition form](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/requisition-form-en.png)
+![Requisition form](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/requisition-form-en.png)
 
 *Out-of-game render.*
 
@@ -71,9 +71,9 @@ On a server with [drop zones](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_
 
 In the crate's trunk you find one case per unit, named after its lot, for example **Requisition Case: Rations**. Right-click it: **Open Supply Case**.
 
-![The crate's trunk with requisition cases](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-crate-trunk.png)
+![The crate's trunk with requisition cases](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-crate-trunk.png)
 
-![Form and liaison post in game](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-console-requisition.png)
+![Form and liaison post in game](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-console-requisition.png)
 
 *In game: the form opens next to the liaison post console.*
 
@@ -81,7 +81,7 @@ In the crate's trunk you find one case per unit, named after its lot, for exampl
 
 Under **SPECIAL ORDER**, the **Siren decoy** (3 pts) drops a dummy crate whose siren draws the infected away from you.
 
-![Siren decoy in the form](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/requisition-decoy-fr.png)
+![Siren decoy in the form](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/requisition-decoy-fr.png)
 
 *Out-of-game render (French version).*
 

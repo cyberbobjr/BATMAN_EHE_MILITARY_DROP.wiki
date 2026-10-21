@@ -42,7 +42,8 @@ Le mod lit ses options à chaque usage : une nouvelle valeur vaut pour l'appel, 
 
 | Option | Clé | Défaut | Effet |
 |---|---|---|---|
-| Code d'authentification | `AuthCode` | Code de la semaine, chiffré | Aucun / Code fixe, en clair sur les notes / Code de la semaine, en clair sur les notes / Code de la semaine, chiffré (station de chiffres et carnet). 3 codes faux dans la journée : la base ignore l'appelant jusqu'au lendemain. |
+| Code d'authentification | `AuthCode` | Code périodique, chiffré | Aucun / Code fixe, en clair sur les notes / Code périodique, en clair sur les notes / Code périodique, chiffré (station de chiffres et carnet). 3 codes faux dans la journée : la base ignore l'appelant jusqu'au lendemain. |
+| Changement du code | `CodePeriod` | Chaque semaine (lundi) | Quand le code périodique change (calendrier du jeu) : chaque lundi à 00:00, un lundi sur deux à 00:00, ou le 1er de chaque mois à 00:00. Le précédent reste accepté pendant 24 heures. Choisir une période plus longue sur les serveurs où les jours de jeu passent vite. Le carnet ne change jamais. |
 | Fréquence de la station de chiffres (MHz) | `NumbersStationFrequency` | 0 | 0 : fréquence libre des ondes courtes tirée au hasard, de 10 à 25 MHz. Mode chiffré seulement. Redémarrage requis. |
 | Fréquence des notes militaires | `NoteDropRate` | Normale (1/50) | Extrêmement rare 1/1000, Très rare 1/500, Rare 1/100, Normale 1/50, Courante 1/25, Débogage 1/2. |
 | Notes seulement sur les zombies militaires et policiers | `NotesOnlyArmyPolice` | vrai | Seules les tenues de la liste ci-dessous portent des notes. |
@@ -218,7 +219,7 @@ Où l'ouvrir :
 
 La fenêtre **Zones de largage (admin)** reprend le panneau des zones d'animaux du jeu. En tête : la carte attendue, le mode de placement et le nombre de zones utilisables. La liste montre les zones groupées par secteur, avec leur état (active, désactivée, carte non chargée), leurs coins, leur taille, leur poids et leurs avertissements, puis les premiers problèmes du fichier. Cochez **Surbrillance** (en haut à droite des boutons, décochée au départ, retenue jusqu'à ce que vous quittiez la partie) pour éclairer au sol, en continu, les cases du pourtour de chaque zone : vert active, gris désactivée, orange carte non chargée, la zone sélectionnée plus marquée. Seules les cases chargées autour de vous s'éclairent, puis les nouvelles à mesure que vous vous déplacez ; vous seul les voyez, et elles disparaissent quand vous décochez la case ou fermez la fenêtre (elles restent pendant l'édition). Les messages de l'outil (zone ajoutée, refus, fichier rechargé) s'affichent dans la fenêtre, jamais au-dessus de votre personnage : les joueurs proches ne voient rien.
 
-![La fenêtre Zones de largage (admin), ouverte depuis le menu de debug en solo (jeu en anglais) : zones groupées par secteur, avec leur état, leurs coins, leur taille et leur poids](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-zones-list.png)
+![La fenêtre Zones de largage (admin), ouverte depuis le menu de debug en solo (jeu en anglais) : zones groupées par secteur, avec leur état, leurs coins, leur taille et leur poids](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-zones-list.png)
 
 Boutons :
 
@@ -240,7 +241,7 @@ Manette : croix haut et bas pour choisir une zone, A modifie, X active ou désac
 4. Remplissez **Nom de la zone**, **Secteur** (un secteur connu, ou **Nouveau secteur...** et son nom dans **Nouveau secteur**) et **Poids (1-100)**, puis appuyez sur **Ajouter une zone**.
 5. Le serveur contrôle la zone et répond dans l'éditeur : « Zone de largage z4 ajoutée. », avec ses avertissements, ou un refus (trop grande, hors de la carte, chevauchement d'une zone non-PvP ou d'un refuge, déjà 200 zones, fichier avec une erreur de syntaxe). Il écrit `dropzones.txt` et le recharge. En cas de succès, l'éditeur se ferme et la nouvelle zone est sélectionnée dans la liste. **Annuler** revient à la liste.
 
-![Ajout d'une zone (jeu en anglais) : l'éditeur affiche les coins et la taille, et le rectangle tracé s'éclaire au sol](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-zones-add.png)
+![Ajout d'une zone (jeu en anglais) : l'éditeur affiche les coins et la taille, et le rectangle tracé s'éclaire au sol](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-zones-add.png)
 
 Manette : la croix déplace la case visée (en partant de la vôtre), A fixe le premier coin puis le second, B annule le tracé. Une fois le rectangle tracé, la croix parcourt le formulaire et B annule.
 
@@ -303,6 +304,8 @@ Les zones de largage ont leur propre outil, dans le panneau d'admin du jeu : voi
 | `Zomboid/Lua/MilitaryDrop/code_<sp ou mp>_<partie>_<joueur>.txt` | Code saisi par un joueur, gardé sur son ordinateur. |
 
 Ne partagez ni ne supprimez jamais la graine en cours de partie : les notes et carnets déjà trouvés ne correspondraient plus. Confiance, stations, missions et postes sont sauvegardés avec le monde, dans des données que les clients ne peuvent pas lire.
+
+Un monde neuf reçoit des secrets neufs (depuis la 0.4.3). Sur un serveur multijoueur, la partie `<partie>` de ces noms est le nom du serveur, qui ne change pas quand on efface le monde. Quand le jeu crée un monde neuf (pas de `map_t.bin` dans la sauvegarde, `map_ver.bin` en solo), le mod tire une nouvelle graine et un nouveau code fixe et réécrit les deux fichiers ; le journal du serveur affiche `[MilitaryDrop] new world: the code seed and the fixed code are drawn again`. Un monde qui continue garde ses fichiers. Un serveur remis à zéro avant la 0.4.3 utilise encore la graine de son monde précédent : arrêtez le serveur et supprimez les deux fichiers pour en tirer de nouveaux, avant que les joueurs trouvent mémos ou carnets.
 
 ## Caisse au contenu inattendu
 

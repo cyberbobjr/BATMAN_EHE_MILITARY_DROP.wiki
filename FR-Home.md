@@ -4,7 +4,7 @@
 
 Military Drop est un mod Project Zomboid Build 42.21 : appelez l'armée par radio, remplissez un formulaire de réquisition, et arrivez à la caisse avant les morts.
 
-![Une caisse de ravitaillement en jeu](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/header.png)
+![Une caisse de ravitaillement en jeu](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/header.png)
 
 1. [Démarrer](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-01-getting-started) : installation, ce qu'il vous faut, solo et multijoueur, compatibilité.
 2. [Appeler un largage](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-02-calling-a-drop) : fréquence, code de la semaine, station de chiffres et carnet, section Logistique de la radio, hélicoptère, caisse et horde.
@@ -14,3 +14,4 @@ Military Drop est un mod Project Zomboid Build 42.21 : appelez l'armée par radi
 6. [Administration](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-06-server-admin) : options du bac à sable, fichier des lots, zones de largage des serveurs PvP, outils d'admin, fichiers, commandes de débogage.
 7. [Extraction Fulton](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-07-fulton) : envoyer renseignement et matériel par ballon contre de la confiance.
 8. [FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-08-faq)
+9. [Hélicoptère abattu](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-09-helicopter-crash) : le MAYDAY, le lieu du crash, la récupération de l'épave et l'enregistreur de vol.

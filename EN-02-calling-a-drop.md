@@ -6,7 +6,7 @@
 
 Military and police zombies sometimes carry a **Military Memo** (about 1 in 50 by default). Right-click it and choose **Inspect**.
 
-![Military memo](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/memo-en.png)
+![Military memo](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/memo-en.png)
 
 *Out-of-game render. In your game the frequencies are different.*
 
@@ -17,7 +17,7 @@ Military and police zombies sometimes carry a **Military Memo** (about 1 in 50 b
 
 A code is two words of the military alphabet and two digits, for example `BRAVO-KILO-42`. Case, spaces and hyphens do not matter.
 
-The code changes **every Monday at 00:00** (game calendar). The previous code is still accepted for 24 hours.
+The code changes **every Monday at 00:00** (game calendar), **every other Monday**, or on the **1st of each month at 00:00**, depending on the server's choice (`CodePeriod` option). The previous code is still accepted for 24 hours. The memos give the right schedule.
 
 ### The numbers station
 
@@ -33,13 +33,13 @@ You can hear it with a military radio, a ham radio or the best civilian walkie-t
 
 Military zombies sometimes carry a **Military Codebook**, and it can be found in army storage. There is one table per game: every codebook you find is the same.
 
-![Military codebook](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/codebook-en.png)
+![Military codebook](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/codebook-en.png)
 
 *Out-of-game render.*
 
 Look up the first two groups in the table to get the two words. The last two digits are sent in clear. With the table above, `20-71-58` gives `WHISKEY-ALPHA-58`.
 
-![Codebook and memo in game](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-codebook-memo.png)
+![Codebook and memo in game](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-codebook-memo.png)
 
 *In game: the codebook and a memo. Your frequencies are different.*
 
@@ -53,7 +53,7 @@ Look up the first two groups in the table to get the two words. The last two dig
 4. Type the code in the **Code** field. It is remembered for this character, even after you reload.
 5. Press **Request a supply drop**.
 
-![The walkie-talkie window in game, with the Logistics section](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-walkie-logistics.png)
+![The walkie-talkie window in game, with the Logistics section](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-walkie-logistics.png)
 
 *In game: the frequency saved as a preset ("150.6 MHz drop"; yours is different) and the Logistics section at the bottom.*
 
@@ -62,7 +62,7 @@ A greyed button tells you why in its tooltip (radio off, code missing...). Your 
 Where the radio can be:
 
 - **in your hands**;
-- **on your belt**: the mod adds **Device Options** to a clipped walkie-talkie. It stays on, and your character takes it in hand to talk;
+- **on your belt**: listening only. The mod adds **Device Options** to a clipped walkie-talkie; it stays on and shows what it receives above your character, but the call buttons are greyed: take it in hand to talk;
 - **in a bag**: **Device Options** takes it in hand and opens its window;
 - **on your back**: in single player. In multiplayer your character takes it in hand;
 - **placed on the ground**, within 2 tiles.
@@ -85,7 +85,7 @@ The drop point is **150 to 400 tiles** from the caller, on a road or next to a b
 
 > **Drop zones.** On some servers, usually PvP ones, the admin defines **drop zones**. The crate then falls in one of these zones, often in the nearest contested town, instead of 150 to 400 tiles from you, still never in water. Admins: see [Drop zones](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-06-server-admin#drop-zones).
 
-![Helicopter shadow and direction arrow](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-helicopter.png)
+![Helicopter shadow and direction arrow](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-helicopter.png)
 
 The helicopter stops when the game is paused, and resumes its flight after a save and reload.
 
@@ -103,7 +103,7 @@ Every radio **on and tuned** to the military frequency at that moment hears it, 
 
 Missed it? The base repeats the grid of every drop whose supply cases are all still unopened: *"All stations, Logistics. Supply crate still awaiting pickup at grid X / Y."* By default every **6 hours** of game time, for up to **48 hours**; the reminders stop as soon as someone opens a supply case. A reminder works like the announcement: only a radio that is on and tuned hears it and marks your map. Everyone listening hears it too, so others may race you to the crate.
 
-![Drop marker on the map](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-map-drop-marker.png)
+![Drop marker on the map](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-map-drop-marker.png)
 
 ### Map symbols
 
@@ -111,9 +111,9 @@ The base marks your map only if one of your radios **hears** the announcement. T
 
 | Symbol | Meaning | Where |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/map-symbol-drop.png" width="48" alt="Green target"> | **Supply drop**: the announced grid of a crate (or of a decoy, which looks the same) | On a road or next to a building, never in water |
-| <img src="https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/map-symbol-recon.png" width="48" alt="Blue eye"> | **Reconnaissance**: the building or road to check | Confirm within 25 tiles of the symbol |
-| <img src="https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/map-symbol-clearance.png" width="48" alt="Red skull"> | **Clearance**: centre of the zone where the horde was reported | The horde is spread within 40 tiles around it |
+| <img src="https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/map-symbol-drop.png" width="48" alt="Green target"> | **Supply drop**: the announced grid of a crate (or of a decoy, which looks the same) | On a road or next to a building, never in water |
+| <img src="https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/map-symbol-recon.png" width="48" alt="Blue eye"> | **Reconnaissance**: the building or road to check | Confirm within 25 tiles of the symbol |
+| <img src="https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/map-symbol-clearance.png" width="48" alt="Red skull"> | **Clearance**: centre of the zone where the horde was reported | The horde is spread within 40 tiles around it |
 
 Symbols stay on the map after the mission or the drop: erase them yourself when you no longer need them.
 
@@ -121,9 +121,9 @@ Symbols stay on the map after the mission or the drop: erase them yourself when 
 
 Go to the grid. The crate appears when someone arrives and the area is loaded, at most 30 tiles from the announced point. A horde waits around it (3 to 30 zombies by default).
 
-![The crate on the ground with green smoke, and its trunk full of requisition cases](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-crate-trunk.png)
+![The crate on the ground with green smoke, and its trunk full of requisition cases](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-crate-trunk.png)
 
-![The supply crate model](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/crate-model.png)
+![The supply crate model](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/crate-model.png)
 
 *Out-of-game render of the crate.*
 

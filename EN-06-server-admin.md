@@ -42,7 +42,8 @@ The mod reads its options each time it uses them: a new value counts for the nex
 
 | Option | Key | Default | Effect |
 |---|---|---|---|
-| Authentication code | `AuthCode` | Weekly code, encrypted | None / Fixed code, in clear on the notes / Weekly code, in clear on the notes / Weekly code, encrypted (numbers station and codebook). 3 wrong codes in a day: the base ignores the caller until the next day. |
+| Authentication code | `AuthCode` | Rotating code, encrypted | None / Fixed code, in clear on the notes / Rotating code, in clear on the notes / Rotating code, encrypted (numbers station and codebook). 3 wrong codes in a day: the base ignores the caller until the next day. |
+| Code change | `CodePeriod` | Every week (Monday) | When the rotating code changes (game calendar): every Monday at 00:00, every other Monday at 00:00, or on the 1st of each month at 00:00. The previous code is still accepted for 24 hours. Pick a longer period on servers where game days pass quickly. The codebook never changes. |
 | Numbers station frequency (MHz) | `NumbersStationFrequency` | 0 | 0: random free shortwave frequency, 10 to 25 MHz. Encrypted mode only. Restart required. |
 | Military notes drop rate | `NoteDropRate` | Normal (1/50) | Extremely rare 1/1000, Very rare 1/500, Rare 1/100, Normal 1/50, Common 1/25, Debug 1/2. |
 | Notes only on military and police zombies | `NotesOnlyArmyPolice` | true | Only outfits from the list below carry memos. |
@@ -218,7 +219,7 @@ Where to open it:
 
 The **Drop zones (admin)** window is modelled on the game's animal zones panel. At the top: the expected map, the placement mode and the count of usable zones. The list shows the zones grouped by sector, with their state (active, disabled, map not loaded), corners, size, weight and warnings, then the first problems of the file. Tick **Highlight** (top right of the buttons, unticked at first, remembered until you quit the game) to light up the border squares of every zone on the ground, steadily: green active, grey disabled, orange map not loaded, the selected zone in a stronger shade. Only the squares around you that the game has loaded are lit, and new ones as you move; only you see them, and they are removed when you untick the box or close the window (they stay while the editor is open). The tool's messages (zone added, refusal, file reloaded) appear in the window, never above your character, so nearby players see nothing.
 
-![The Drop zones (admin) window, opened from the single-player debug menu: zones grouped by sector, with their state, corners, size and weight](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-zones-list.png)
+![The Drop zones (admin) window, opened from the single-player debug menu: zones grouped by sector, with their state, corners, size and weight](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-zones-list.png)
 
 Buttons:
 
@@ -240,7 +241,7 @@ Gamepad: D-pad up and down selects a zone, A edits, X enables or disables, Y add
 4. Fill in **Zone Name**, **Sector** (a known sector, or **New sector...** and its name in **New sector**) and **Weight (1-100)**, then press **Add Zone**.
 5. The server checks the zone and answers in the editor: "Drop zone z4 added.", with its warnings, or a refusal (too large, off the map, overlapping a non-PvP zone or a safehouse, 200 zones already, file with a syntax error). It writes `dropzones.txt` and reloads it. On success the editor closes and the new zone is selected in the list. **Cancel** returns to the list.
 
-![Adding a zone: the editor shows the corners and the size, and the drawn rectangle lights up on the ground](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-zones-add.png)
+![Adding a zone: the editor shows the corners and the size, and the drawn rectangle lights up on the ground](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-zones-add.png)
 
 Gamepad: the D-pad moves the target square (starting from yours), A sets the first corner then the second one, B cancels the outline. Once the rectangle is drawn, the D-pad moves through the form and B cancels.
 
@@ -303,6 +304,8 @@ Drop zones have their own tool, in the game's admin panel: see [In-game tool](#i
 | `Zomboid/Lua/MilitaryDrop/code_<sp or mp>_<save>_<player>.txt` | Code typed by a player, kept on that player's computer. |
 
 Never share or delete the seed file during a game: memos and codebooks already found would no longer match. Trust, stations, missions and posts are saved with the world, in data that clients cannot read.
+
+A new world gets new secrets (since 0.4.3). On a multiplayer server the `<save>` part of these names is the server name, which stays the same when the world is wiped. When the game creates a new world (no `map_t.bin` in the save, `map_ver.bin` in singleplayer), the mod draws a new seed and a new fixed code and overwrites both files; the server log shows `[MilitaryDrop] new world: the code seed and the fixed code are drawn again`. A world that goes on keeps its files. A server wiped before 0.4.3 still uses the seed of its previous world: stop the server and delete both files to draw new ones, before players find memos or codebooks.
 
 ## Crate with unexpected contents
 

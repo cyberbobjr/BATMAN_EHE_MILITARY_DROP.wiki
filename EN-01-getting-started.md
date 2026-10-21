@@ -4,7 +4,7 @@
 
 Military Drop lets you call the army by radio for a supply airdrop. A helicopter flies over, drops a crate far from you, and announces where it landed to anyone listening. The noise draws the dead.
 
-![A supply crate surrounded by zombies](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-decoy-crate.png)
+![A supply crate surrounded by zombies](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-decoy-crate.png)
 
 ## Install
 
@@ -17,7 +17,7 @@ No other mod is required. You can add the mod to an existing save: military note
 ## What you need
 
 - **A military radio.** Only these can call the base:
-  - US Army Walkie Talkie (in hand, on the belt, in a bag, or placed on the ground);
+  - US Army Walkie Talkie (in hand, in a bag, or placed on the ground; clipped to the belt it only listens);
   - US Army Manpack Radio;
   - US Army Ham Radio (placed). It can also become your [liaison post](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-05-liaison-post).
 - **The military frequency.** It is written on military memos carried by military and police zombies. It is different in every game.

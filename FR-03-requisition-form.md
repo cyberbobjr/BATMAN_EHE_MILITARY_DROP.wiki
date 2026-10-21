@@ -4,7 +4,7 @@
 
 Quand la base accepte votre appel, elle répond *« Station Kilo-7, ici Logistique. Transmettez votre réquisition, à vous. »* et le formulaire s'ouvre à côté de la fenêtre radio. Vous choisissez ce que l'hélicoptère apporte.
 
-![Formulaire de réquisition, au départ (palier I seulement)](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/requisition-form-start-fr.png)
+![Formulaire de réquisition, au départ (palier I seulement)](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/requisition-form-start-fr.png)
 
 *Rendu hors jeu : une station neuve, palier I seulement.*
 
@@ -71,9 +71,9 @@ Sur un serveur à [zones de largage](https://github.com/cyberbobjr/BATMAN_EHE_MI
 
 Dans le coffre de la caisse, vous trouvez une caisse par unité, au nom de son lot, par exemple **Caisse de réquisition : Rations**. Clic droit : **Ouvrir la caisse de ravitaillement**.
 
-![Le coffre de la caisse et les caisses de réquisition](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-crate-trunk.png)
+![Le coffre de la caisse et les caisses de réquisition](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-crate-trunk.png)
 
-![Formulaire et poste de liaison en jeu](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-console-requisition.png)
+![Formulaire et poste de liaison en jeu](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-console-requisition.png)
 
 *En jeu (version anglaise) : le formulaire s'ouvre à côté de la console du poste de liaison.*
 
@@ -81,7 +81,7 @@ Dans le coffre de la caisse, vous trouvez une caisse par unité, au nom de son l
 
 Sous **COMMANDE SPÉCIALE**, le **Leurre à sirène** (3 pts) largue une caisse factice dont la sirène attire les infectés loin de vous.
 
-![Leurre à sirène dans le formulaire](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/requisition-decoy-fr.png)
+![Leurre à sirène dans le formulaire](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/requisition-decoy-fr.png)
 
 *Rendu hors jeu.*
 

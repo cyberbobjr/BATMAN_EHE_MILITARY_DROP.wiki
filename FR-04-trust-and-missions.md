@@ -52,7 +52,7 @@ Valeurs par défaut et durées en jeu.
 
 Ces échanges ne demandent **aucun code** : seulement une radio militaire réglée sur la fréquence militaire. Ils sont dans la section **Logistique** de la fenêtre radio (**Options de l'appareil**).
 
-![Section Logistique](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/radio-logistics-fr.png)
+![Section Logistique](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/radio-logistics-fr.png)
 
 *Rendu hors jeu.*
 
@@ -72,7 +72,7 @@ Les zombies militaires laissent les plaques d'identité du jeu, gravées au nom 
 
 De temps en temps, la base donne un ordre à **toutes les stations** sur la fréquence militaire. Les missions sont publiques : toutes les stations qui les entendent peuvent les remplir. Seuls les auditeurs reçoivent le repère sur la carte.
 
-![Missions sur la console et annonce en jeu](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/ingame-console-missions.png)
+![Missions sur la console et annonce en jeu](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-console-missions.png)
 
 *En jeu (version anglaise).*
 
@@ -92,7 +92,7 @@ Un **crâne** rouge marque la zone. La horde apparaît quand le premier joueur a
 - Quand **90 %** de la horde est mort, le personnage qui en a abattu le plus gagne +5. Le feu et les pièges tuent, mais ne créditent personne.
 
 
-Symboles des missions sur la carte : <img src="https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/map-symbol-recon.png" width="32" alt="Œil bleu"> reconnaissance, <img src="https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/guide/images/map-symbol-clearance.png" width="32" alt="Tête de mort rouge"> nettoyage (voir [Symboles sur la carte](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-02-calling-a-drop#symboles-sur-la-carte)).
+Symboles des missions sur la carte : <img src="https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/map-symbol-recon.png" width="32" alt="Œil bleu"> reconnaissance, <img src="https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/map-symbol-clearance.png" width="32" alt="Tête de mort rouge"> nettoyage (voir [Symboles sur la carte](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-02-calling-a-drop#symboles-sur-la-carte)).
 
 ### Appel de contrôle
 
