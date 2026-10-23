@@ -20,6 +20,9 @@ Only military radios have the section (US Army Walkie Talkie, Manpack Radio, Ham
 **I missed the announcement. Where is the crate?**
 The marker appears only on the maps of players whose radio was **on and tuned to the military frequency** at that moment. It is the most common trap: save the frequency with **Add preset** and keep a radio on. Keep listening: the base repeats the grid every 6 hours by default, until someone opens a supply case (48 hours at most). If you missed it, ask someone who was listening, or read the log of your [liaison post](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-05-liaison-post) if it was on.
 
+**There is no recon or clearance symbol on my map.**
+Same rule as the drops: the symbol appears only if your radio hears the announcement. Open orders are repeated every 6 hours by default, and pressing **Confirm the recon** too far away (or **Clearance status** before the horde is spotted) also gives you the grid and the symbol.
+
 **I reached the grid but there is no crate.**
 The crate is placed when someone arrives and the area is loaded, up to 30 tiles from the announced point. Look around.
 
@@ -36,7 +39,7 @@ No. A decoy looks exactly like a real drop until someone opens the trunk.
 Yes. Crates draw from the game's loot tables, including your mods' items.
 
 **Do I need Expanded Helicopter Events?**
-No. Military Drop is standalone. HEF and Signal Smoke are optional companions.
+No. Military Drop is a standalone rewrite: it only requires Belt Walkie-Talkie (with TooltipLib) and Signal Smoke. HEF is an optional companion.
 
 **Where do I report a bug?**
 On the Steam Workshop page or in the [GitHub issues](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/issues). Please attach `Zomboid/console.txt`, and enable the **Debug log** sandbox option if you can.
