@@ -15,6 +15,8 @@
 - [FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-08-faq)
 - [Helicopter crash (Mayday)](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-09-helicopter-crash)
 
+- [RJ-93 radio jammer (optional)](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-10-radio-jammer)
+
 ## Français
 
 - [Military Drop : guide du joueur](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-Home)
@@ -27,4 +29,6 @@
 - [Extraction Fulton](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-07-fulton)
 - [FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-08-faq)
 - [Hélicoptère abattu (Mayday)](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-09-helicopter-crash)
+
+- [Brouilleur radio RJ-93 (facultatif)](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-10-radio-jammer)
 

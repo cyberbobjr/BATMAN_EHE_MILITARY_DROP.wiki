@@ -1,5 +1,7 @@
 # Military Drop: player's guide
 
+> Guide for Military Drop 0.8.0.
+
 [Français](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-Home) · [Guide home](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/Home)
 
 Military Drop is a Project Zomboid Build 42.21 mod: call the army by radio, fill a requisition form, and race the dead to the supply crate.
@@ -15,3 +17,5 @@ Military Drop is a Project Zomboid Build 42.21 mod: call the army by radio, fill
 7. [Fulton extraction](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-07-fulton): send intelligence and gear by balloon for trust.
 8. [FAQ](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-08-faq)
 9. [Helicopter crash](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-09-helicopter-crash): the MAYDAY, the crash site, wreck salvage and the flight recorder.
+
+10. [RJ-93 radio jammer (optional)](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-10-radio-jammer) : recipe, battery, controls and interference.

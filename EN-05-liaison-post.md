@@ -1,5 +1,7 @@
 # Liaison post
 
+> Version 0.8.0: transmissions also include **Weekly requirements**, **Report zombie concentration** and **Confirm supply receipt**; see [trust and missions](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-04-trust-and-missions). A relay outage or an [RJ-93 jammer](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-10-radio-jammer) may reject transmission with an explicit reason.
+
 [Français](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-05-liaison-post) · [Guide home](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-Home) · Previous: [Trust and missions](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-04-trust-and-missions) · Next: [Server admin](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-06-server-admin)
 
 A liaison post is a fixed military radio that your station uses as its base. It keeps a log of what the base says, shows your orders and trust, and gives more trust for announced dog tags.
@@ -21,6 +23,8 @@ A liaison post is a fixed military radio that your station uses as its base. It 
 
 ## The console
 
+No portable radio is needed for your daily report or a radio check: select **Send situation report** or the open check in the affairs list and use its action button. Recon confirmation, clearance status and Fulton passage requests are also available there. A completed report or check cannot pay twice, even if you switch radios. Recon still requires your character to be inside its mission area.
+
 **Top**: three lamps. **ON** (powered and on), **RX** (blinks when a message comes in), **PWR** with the power source (mains, generator, battery) and the battery level. On the right: your call sign and the frequency.
 
 **LOG**: everything the base says to your station or to all stations, with the date and time. The post only receives while it is on, powered and tuned. Otherwise a line marks the gap: *"-- no reception (3 message(s) missed) --"*. The post keeps receiving while you are away.
@@ -40,3 +44,16 @@ The console stays open while you use its buttons, and closes if you walk away fr
 ![The console and the form in game](https://raw.githubusercontent.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/main/docs/images/screenshots/ingame-console-requisition.png)
 
 > The console never tells you whether the radio is on the military frequency. Use the memos.
+
+
+In 0.8.0, transmitting the data returns the physical recorder to your inventory and removes it from the post’s pending recorder list. A **TooltipLib** notice reads **“Data already transmitted to the base”** and explains that you can [dismantle it](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/EN-09-helicopter-crash). Trust remains unique per crash site. Older returned recorders are recognized from the existing registry when opening the post or during periodic inventory updates; no mission state is reset.
+
+### Orders shown at the post
+
+The **Orders** list shows active **recon**, **clearance**, **radio check** and **relay repair** missions. Select one for its grid, remaining time and instructions; clearance also shows progress. Existing confirmation actions remain available for the relevant mission types.
+
+A relay mission launched by an admin appears just like a natural outage on the next post refresh. It identifies the cabinet and the electronic scrap to bring. Repair the cabinet on site, never remotely from the post. The order disappears after repair or emergency bypass.
+
+### Completed missions
+
+The **Completed missions** section retains the latest 20 clearance results. Select a result to see its status, grid, completion date, your contribution and the trust you actually received. Successful, expired and cancelled orders are identified separately. These records remain after reconnecting and after the temporary green map check disappears; viewing them never awards another reward. Results from before this feature was installed cannot be reconstructed.
