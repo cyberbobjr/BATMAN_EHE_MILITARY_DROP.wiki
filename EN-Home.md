@@ -1,6 +1,6 @@
 # Military Drop: player's guide
 
-> Guide for Military Drop 0.8.0.
+> Guide for Military Drop 0.8.1.
 
 [Français](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/FR-Home) · [Guide home](https://github.com/cyberbobjr/BATMAN_EHE_MILITARY_DROP/wiki/Home)
 
